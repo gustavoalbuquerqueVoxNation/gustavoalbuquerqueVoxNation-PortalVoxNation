@@ -1,0 +1,1 @@
+window.CAPAS={"capa":"","telas":[]};

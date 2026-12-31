@@ -1,0 +1,16 @@
+COMO COLOCAR NO AR (GitHub Pages, grátis)
+1. Crie uma conta em github.com e um repositório público, por exemplo "voxgames".
+2. Em Settings > Pages > Source, escolha "GitHub Actions".
+3. Envie todos os arquivos desta pasta para o repositório (Add file > Upload files).
+   A pasta .github pode ficar oculta no seu computador. Se ela não subir, use
+   Add file > Create new file, digite o nome .github/workflows/site.yml e cole o conteúdo.
+4. Na aba Actions, abra "Publicar site" e clique em "Run workflow".
+O endereço aparece em Settings > Pages (seunome.github.io/voxgames).
+
+Os devlogs são conferidos de hora em hora. Sem atividade no repositório por 60 dias,
+o GitHub pausa o agendamento; basta reativar na aba Actions.
+
+ABA DE VÍDEOS (arquivo videos.js)
+- Canal Vox Nation: cole o endereço do canal em canalVox. Os vídeos recentes
+  entram sozinhos quando o site é publicado e nas conferências de hora em hora.
+- Criadores: uma linha por vídeo, com nome, título e link.
