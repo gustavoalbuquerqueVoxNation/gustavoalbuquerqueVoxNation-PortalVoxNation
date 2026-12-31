@@ -13,40 +13,53 @@ nav button{border-color:transparent}button[aria-selected=true],.b.c{background:v
 .b:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0b1e3866}.b:not(.c):hover,nav button:not([aria-selected=true]):hover{background:#ffffff1f}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 article{position:relative;overflow:hidden;background:linear-gradient(160deg,#2a5282,#1f3d63);border:1px solid #ffffff29;border-radius:18px;padding:26px;margin-bottom:22px;box-shadow:0 16px 40px #0c213e59}
-.destaque,.carta{display:grid;gap:26px;align-items:center}@media(min-width:760px){.destaque{grid-template-columns:1.15fr 1fr}.carta{grid-template-columns:1fr 260px}}
+.destaque,.carta{display:grid;gap:26px;align-items:center}@media(min-width:760px){.destaque{grid-template-columns:1.15fr 1fr}.carta{grid-template-columns:1fr 315px}}
 h2{font-size:clamp(22px,4vw,30px)}p{color:var(--m);margin:0 0 16px}
 .capa{display:block;width:100%;border-radius:12px;box-shadow:0 10px 28px #0a1c3673}
+.carta .capa{max-width:315px;margin:auto}
 .acoes{display:flex;gap:10px;flex-wrap:wrap}
 .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:22px}.galeria[hidden]{display:none}
 .galeria img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid #ffffff33;display:block;transition:transform .2s}.galeria a:hover img{transform:scale(1.03)}
-.leque{position:relative;height:190px}.leque i{position:absolute;left:50%;top:14px;width:112px;height:158px;margin-left:-56px;border-radius:12px;background:#f4f1e8;border:5px solid var(--y);box-shadow:0 10px 24px #0a1c3666;transform-origin:50% 120%}
-.leque i::after{content:"";position:absolute;inset:14px;border-radius:6px;background:linear-gradient(#2b5282 0 62%,transparent 62%),repeating-linear-gradient(transparent 0 9px,#9aa9bd 9px 14px)}
-.leque i:nth-child(1){transform:rotate(-17deg)}.leque i:nth-child(3){transform:rotate(17deg)}
-.tarja{position:absolute;top:28px;right:-62px;transform:rotate(35deg);background:repeating-linear-gradient(45deg,#f8c21c 0 14px,#e8b000 14px 28px);color:#111;font-weight:800;padding:5px 60px;font-size:13px}
 ul{list-style:none;padding:0;margin:0}li{border-top:1px solid #ffffff26;padding:12px 0}li a{color:var(--t);font-weight:700}li a:hover{color:var(--y)}li small{display:block;color:var(--m)}
 .titulo{margin:6px 0 16px;padding-left:12px;border-left:5px solid var(--y)}h3{font-size:20px}
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:34px}.grade article{margin:0}.grade p{margin:0}
-.usa{padding-top:26px}.usa h3{padding-right:70px}.usa .tarja{top:22px;right:-58px}footer{text-align:center;color:var(--m);font-size:14px;margin-top:30px}footer a{color:var(--t)}
+footer{text-align:center;color:var(--m);font-size:14px;margin-top:30px}footer a{color:var(--t)}
 .video{padding:14px}.video .tela{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;margin-bottom:12px}.video img.tela{object-fit:cover}.video h3{font-size:17px}.video a{color:var(--t)}.video a:hover{color:var(--y)}
 @media(max-width:480px){nav{gap:2px}nav button{padding:9px 11px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+[data-inicio]:not(.liberado){display:none!important}
+.jogos{display:grid;gap:18px}.jogo{display:grid;gap:20px;align-items:center;margin:0;padding:16px}.jogo p{margin:0 0 8px}
+@media(min-width:640px){.jogo{grid-template-columns:260px 1fr}}
+.arte{width:100%;aspect-ratio:315/250;object-fit:cover;border-radius:12px;display:block}
+.jogo h3 a{color:var(--t);text-decoration:none}.jogo h3 a::after{content:"";position:absolute;inset:0}
+.jogo:has(a){transition:transform .15s,border-color .15s}.jogo:has(a):hover{transform:translateY(-3px);border-color:var(--y)}
+.jogo:focus-within{outline:3px solid #fff;outline-offset:3px}.ir{color:var(--y);font-weight:700}
+.obra{display:grid;place-items:center;overflow:hidden;background:#152d4d;border:2px dashed #ffffff4d}
+.obra span{width:120%;text-align:center;transform:rotate(-12deg);padding:10px 0;font-weight:800;font-size:15px;color:#111;background:#f8c21c;border-block:6px solid #111}
+@media(max-width:560px){nav{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:22px}}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Public+Sans:wght@400;700&display=swap"></head><body><div class="w">
 <header><div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Portal Vox Nation</h1><p>Jogos de simulação e estratégia política</p></header>
-<nav role="tablist"><button role="tab" data-a="inicio">Início</button><button role="tab" data-a="desenvolvimento">Desenvolvimento</button><button role="tab" data-a="videos">Vídeos</button></nav>
+<nav role="tablist"><button role="tab" data-a="inicio">Início</button><button role="tab" data-a="desenvolvimento">Desenvolvimento</button><button role="tab" data-a="devlogs">Devlogs</button><button role="tab" data-a="videos">Vídeos</button></nav>
 <main>
 <section id="inicio">
 <article class="destaque"><img class="capa" id="capa" src="mapa.jpg" alt="Vox Nation: Brasil"><div><h2>Vox Nation: Brasil</h2><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p>
 <div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/vox-brasil">Comprar a versão completa no itch.io</a><a class="b" href="https://albuquerque-voxgames.itch.io/vox-01">Jogar a demo grátis</a></div></div></article>
 <div class="galeria" id="galeria" hidden></div>
-<article class="carta"><div><h2>DECRETO</h2><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p></div><div class="leque" aria-hidden="true"><i></i><i></i><i></i></div></article>
+<article class="carta"><div><h2>DECRETO</h2><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/decreto">Jogar DECRETO no itch.io</a></div></div><a href="https://albuquerque-voxgames.itch.io/decreto"><img class="capa" src="decreto.png" width="315" height="250" alt="DECRETO: governe o Brasil, um decreto por vez"></a></article>
 </section>
 <section id="desenvolvimento">
 <h2 class="titulo">Geral</h2>
-<div class="grade">
-<article><h3>Vox Nation: Brasil</h3><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p></article>
-<article><h3>DECRETO</h3><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p></article>
-<article class="usa"><span class="tarja">Em breve</span><h3>Vox Nation: USA</h3><p>A próxima versão de Vox Nation, agora no comando dos Estados Unidos.</p></article>
+<div class="jogos">
+<!-- CONTEÚDO COM DATA: coloque data-inicio="AAAA-MM-DD" (ou "AAAA-MM-DD 18:00") em qualquer elemento.
+Exemplo (copie a linha abaixo para FORA deste comentário e mude o texto):
+<article class="jogo" data-inicio="2027-01-15"><div><h3>Novidade</h3><p>Texto que só aparece a partir de 15/01/2027.</p></div></article>
+FIM DO EXEMPLO -->
+<article class="jogo"><img class="arte capa-brasil" src="mapa.jpg" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/vox-brasil">Vox Nation: Brasil</a></h3><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p><span class="ir" aria-hidden="true">Ver no itch.io</span></div></article>
+<article class="jogo"><img class="arte " src="decreto.png" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/decreto">DECRETO</a></h3><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><span class="ir" aria-hidden="true">Ver no itch.io</span></div></article>
+<article class="jogo"><div class="arte obra"><span>EM DESENVOLVIMENTO</span></div><div><h3>Vox Nation: USA</h3><p>A próxima versão de Vox Nation, agora no comando dos Estados Unidos.</p></div></article>
 </div>
+</section>
+<section id="devlogs">
 <h2 class="titulo">Devlogs do itch.io</h2>
 <div id="logs"></div>
 </section>
@@ -59,7 +72,7 @@ ul{list-style:none;padding:0;margin:0}li{border-top:1px solid #ffffff26;padding:
 <footer>Portal Vox Nation · <a href="https://albuquerque-voxgames.itch.io/vox-brasil">itch.io</a></footer></div>
 <script src="devlogs.js"></script><script src="capas.js"></script><script src="videos.js"></script><script src="canal.js"></script><script>
 const imgs=window.CAPAS||{};
-if(imgs.capa)document.getElementById('capa').src=imgs.capa;
+if(imgs.capa)document.querySelectorAll('#capa,.capa-brasil').forEach(e=>e.src=imgs.capa);
 for(const src of imgs.telas||[]){const g=document.getElementById('galeria'),a=document.createElement('a'),i=document.createElement('img');a.href=i.src=src;i.alt='Tela de Vox Nation: Brasil';i.loading='lazy';a.append(i);g.append(a);g.hidden=false}
 const logs=document.getElementById('logs');
 for(const [jogo,posts] of Object.entries(window.DEVLOGS||{})){
@@ -81,7 +94,10 @@ function mostrar(alvo,lista,canal){const g=document.getElementById(alvo);
   if(canal){const l=el('a','Abrir o canal',p);l.href=canal;l.style.color='inherit'}}}
 mostrar('v-canal',window.CANAL||[],window.VIDEOS?.canalVox);
 mostrar('v-criadores',window.VIDEOS?.criadores||[]);
-function aba(){const h=location.hash.slice(1),n=['desenvolvimento','videos'].includes(h)?h:'inicio';
+function quando(t){const [d,h='00:00']=t.trim().split(/[ T]+/);return new Date(d+'T'+h+':00-03:00')}
+const teste=new URLSearchParams(location.search).get('data'),agora=teste?quando(teste):new Date();
+document.querySelectorAll('[data-inicio]').forEach(e=>{if(agora>=quando(e.dataset.inicio))e.classList.add('liberado')});
+function aba(){const h=location.hash.slice(1),n=['desenvolvimento','devlogs','videos'].includes(h)?h:'inicio';
  document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==n);
  document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-selected',b.dataset.a===n))}
 document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>location.hash=b.dataset.a);onhashchange=aba;aba();
