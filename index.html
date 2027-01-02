@@ -41,14 +41,38 @@ footer{text-align:center;color:var(--m);font-size:14px;margin-top:30px}footer a{
 .mini{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.mini button{padding:7px 16px;font-size:14px}
 @media(max-width:560px){nav button:last-child{grid-column:1/-1}}
 .item p{white-space:pre-line;overflow-wrap:anywhere;margin:0}.item h3{color:var(--y)}
+.duo{display:grid;gap:22px}@media(min-width:760px){.duo{grid-template-columns:1fr 1fr}}
+.duo article{display:flex;flex-direction:column;gap:18px;margin:0;padding:20px}.duo article>div{flex:1;display:flex;flex-direction:column}.duo .acoes{margin-top:auto}
+.duo>article>.capa,.duo>article>a{order:-1}.duo .capa{width:100%;max-width:none;height:250px;object-fit:contain;margin:0}
+.w{padding-top:27px}.barras{height:30px}.barras i:nth-child(1){height:8px}.barras i:nth-child(2){height:15px}.barras i:nth-child(3){height:22px}.barras i:nth-child(4){height:29px}
+h1{font-size:clamp(24px,5.3vw,39px);margin:7px 0 3px}header p{font-size:14px;margin-bottom:10px}header::after{margin-top:4px}nav{margin:18px auto 22px}
+header{position:relative;isolation:isolate}
+header::before{content:"";position:absolute;inset:-20px 0 -6px;z-index:-1;pointer-events:none;
+background:
+radial-gradient(circle at 12% 35%,#f8c21c 0 3px,transparent 4px),
+radial-gradient(circle at 21% 72%,#4fd68a 0 2px,transparent 3px),
+radial-gradient(circle at 83% 30%,#8cc4ff 0 3px,transparent 4px),
+radial-gradient(circle at 90% 68%,#ff6a63 0 2px,transparent 3px),
+radial-gradient(#ffffff33 1px,transparent 1.5px) 0 0/22px 22px,
+linear-gradient(#ffffff14 1px,transparent 1px) 0 0/100% 33px;
+-webkit-mask-image:radial-gradient(closest-side,transparent 20%,#000 60%,transparent);
+mask-image:radial-gradient(closest-side,transparent 20%,#000 60%,transparent)}
+body{isolation:isolate}body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body[data-aba=inicio]::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27320%27%20height%3D%27130%27%3E%3Cpath%20fill%3D%27%230b1e38%27%20fill-opacity%3D%27.5%27%20d%3D%27M0%20130V80h30V55h25v40h20V30h35v70h25V65h30V45h8V30h4v15h8v45h30V75h35V20h30v80h15V60h25v70z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M38%2065h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M85%2042h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M97%2058h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M148%2075h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M222%2035h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M232%2052h5v6h-5z%27/%3E%3Cpath%20fill%3D%27%23f8c21c%27%20fill-opacity%3D%27.2%27%20d%3D%27M286%2075h5v6h-5z%27/%3E%3C/svg%3E") bottom left repeat-x,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2730%27%20r%3D%271.5%27%20fill%3D%27%23fff%27%20fill-opacity%3D%27.22%27/%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%2770%27%20r%3D%271%27%20fill%3D%27%23fff%27%20fill-opacity%3D%27.22%27/%3E%3Ccircle%20cx%3D%27200%27%20cy%3D%2720%27%20r%3D%272%27%20fill%3D%27%23fff%27%20fill-opacity%3D%27.22%27/%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%27150%27%20r%3D%271%27%20fill%3D%27%23fff%27%20fill-opacity%3D%27.22%27/%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%27190%27%20r%3D%271.5%27%20fill%3D%27%23fff%27%20fill-opacity%3D%27.22%27/%3E%3C/svg%3E")}
+body[data-aba=desenvolvimento]::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cpath%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27%20d%3D%27M20%2020h40v40H20zM60%2040h30M90%2025h30v30H90zM110%20110h45v45h-45zM40%20120l25%2025M65%20120l-25%2025%27/%3E%3C/svg%3E")}
+body[data-aba=devlogs]::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27160%27%20height%3D%27180%27%3E%3Cpath%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27%20d%3D%27M30%2030h40l15%2015v55H30zM70%2030v15h15M42%2058h28M42%2072h30M42%2086h20M105%20130l30-30%2010%2010-30%2030-13%203z%27/%3E%3C/svg%3E")}
+body[data-aba=videos]::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27170%27%20height%3D%27170%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2720%27%20y%3D%2725%27%20width%3D%2760%27%20height%3D%2742%27%20rx%3D%2710%27/%3E%3Cpath%20d%3D%27M43%2036l18%2010-18%2010zM115%20105l28%2018-28%2018z%27/%3E%3C/g%3E%3C/svg%3E")}
+body[data-aba=wiki]::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cpath%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27%20d%3D%27M20%2080h70M28%2080V58M46%2080V44M64%2080V52M82%2080V28M110%20150l22-18%2016%2010%2032-34%27/%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2745%27%20r%3D%2718%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27/%3E%3Ccircle%20cx%3D%2755%27%20cy%3D%27145%27%20r%3D%2714%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.11%27%20stroke-width%3D%273%27%20stroke-linejoin%3D%27round%27/%3E%3C/svg%3E")}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Public+Sans:wght@400;700&display=swap"></head><body><div class="w">
 <header><div class="idiomas" role="group" aria-label="Idioma"><button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div><div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Portal Vox Nation</h1><p>Jogos de simulação e estratégia política</p></header>
 <nav role="tablist"><button role="tab" data-a="inicio">Início</button><button role="tab" data-a="desenvolvimento">Desenvolvimento</button><button role="tab" data-a="devlogs">Devlogs</button><button role="tab" data-a="videos">Vídeos</button><button role="tab" data-a="wiki">Wiki</button></nav>
 <main>
 <section id="inicio">
+<div class="duo">
 <article class="destaque"><img class="capa" id="capa" src="mapa.jpg" alt="Vox Nation: Brasil"><div><h2>Vox Nation: Brasil</h2><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p>
 <div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/vox-brasil">Comprar a versão completa no itch.io</a><a class="b" href="https://albuquerque-voxgames.itch.io/vox-01">Jogar a demo grátis</a></div></div></article>
 <article class="carta"><div><h2>DECRETO</h2><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/decreto">Jogar DECRETO no itch.io</a></div></div><a href="https://albuquerque-voxgames.itch.io/decreto"><img class="capa" src="decreto.png" width="315" height="250" alt="DECRETO: governe o Brasil, um decreto por vez"></a></article>
+</div>
 </section>
 <section id="desenvolvimento">
 <h2 class="titulo">Geral</h2>
@@ -126,6 +150,7 @@ function quando(t){const [d,h='00:00']=t.trim().split(/[ T]+/);return new Date(d
 const teste=new URLSearchParams(location.search).get('data'),agora=teste?quando(teste):new Date();
 document.querySelectorAll('[data-inicio]').forEach(e=>{if(agora>=quando(e.dataset.inicio))e.classList.add('liberado')});
 function aba(){const h=location.hash.slice(1),n=['desenvolvimento','devlogs','videos','wiki'].includes(h)?h:'inicio';
+ document.body.dataset.aba=n;
  document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==n);
  document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-selected',b.dataset.a===n))}
 document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>location.hash=b.dataset.a);onhashchange=aba;aba();
