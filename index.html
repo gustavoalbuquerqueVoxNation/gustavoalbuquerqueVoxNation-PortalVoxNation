@@ -18,8 +18,6 @@ h2{font-size:clamp(22px,4vw,30px)}p{color:var(--m);margin:0 0 16px}
 .capa{display:block;width:100%;border-radius:12px;box-shadow:0 10px 28px #0a1c3673}
 .carta .capa{max-width:315px;margin:auto}
 .acoes{display:flex;gap:10px;flex-wrap:wrap}
-.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:22px}.galeria[hidden]{display:none}
-.galeria img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid #ffffff33;display:block;transition:transform .2s}.galeria a:hover img{transform:scale(1.03)}
 ul{list-style:none;padding:0;margin:0}li{border-top:1px solid #ffffff26;padding:12px 0}li a{color:var(--t);font-weight:700}li a:hover{color:var(--y)}li small{display:block;color:var(--m)}
 .titulo{margin:6px 0 16px;padding-left:12px;border-left:5px solid var(--y)}h3{font-size:20px}
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:34px}.grade article{margin:0}.grade p{margin:0}
@@ -32,19 +30,24 @@ footer{text-align:center;color:var(--m);font-size:14px;margin-top:30px}footer a{
 @media(min-width:640px){.jogo{grid-template-columns:260px 1fr}}
 .arte{width:100%;aspect-ratio:315/250;object-fit:cover;border-radius:12px;display:block}
 .jogo h3 a{color:var(--t);text-decoration:none}.jogo h3 a::after{content:"";position:absolute;inset:0}
-.jogo:has(a){transition:transform .15s,border-color .15s}.jogo:has(a):hover{transform:translateY(-3px);border-color:var(--y)}
+.jogo:has(h3 a){transition:transform .15s,border-color .15s}.jogo:has(h3 a):hover{transform:translateY(-3px);border-color:var(--y)}
 .jogo:focus-within{outline:3px solid #fff;outline-offset:3px}.ir{color:var(--y);font-weight:700}
 .obra{display:grid;place-items:center;overflow:hidden;background:#152d4d;border:2px dashed #ffffff4d}
 .obra span{width:120%;text-align:center;transform:rotate(-12deg);padding:10px 0;font-weight:800;font-size:15px;color:#111;background:#f8c21c;border-block:6px solid #111}
 @media(max-width:560px){nav{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:22px}}
+.idiomas{display:flex;justify-content:flex-end;gap:4px}.idiomas button{padding:3px 12px;font-size:13px;border-color:#ffffff40}.idiomas [aria-pressed=true]{background:var(--y);color:#201800;border-color:var(--y)}
+.pe{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.fb{position:relative;z-index:1;padding:7px 16px;font-size:14px}
+.busca{display:flex;align-items:center;gap:10px;padding:10px 18px;margin-bottom:14px;border-radius:999px;background:#183457a6;border:1px solid #ffffff40}.busca svg{width:22px;height:22px;fill:none;stroke:var(--y);stroke-width:2.5;stroke-linecap:round}.busca input{flex:1;min-width:0;background:none;border:0;color:var(--t);font:inherit}
+.mini{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.mini button{padding:7px 16px;font-size:14px}
+@media(max-width:560px){nav button:last-child{grid-column:1/-1}}
+.item p{white-space:pre-line;overflow-wrap:anywhere;margin:0}.item h3{color:var(--y)}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Public+Sans:wght@400;700&display=swap"></head><body><div class="w">
-<header><div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Portal Vox Nation</h1><p>Jogos de simulação e estratégia política</p></header>
-<nav role="tablist"><button role="tab" data-a="inicio">Início</button><button role="tab" data-a="desenvolvimento">Desenvolvimento</button><button role="tab" data-a="devlogs">Devlogs</button><button role="tab" data-a="videos">Vídeos</button></nav>
+<header><div class="idiomas" role="group" aria-label="Idioma"><button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div><div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Portal Vox Nation</h1><p>Jogos de simulação e estratégia política</p></header>
+<nav role="tablist"><button role="tab" data-a="inicio">Início</button><button role="tab" data-a="desenvolvimento">Desenvolvimento</button><button role="tab" data-a="devlogs">Devlogs</button><button role="tab" data-a="videos">Vídeos</button><button role="tab" data-a="wiki">Wiki</button></nav>
 <main>
 <section id="inicio">
 <article class="destaque"><img class="capa" id="capa" src="mapa.jpg" alt="Vox Nation: Brasil"><div><h2>Vox Nation: Brasil</h2><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p>
 <div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/vox-brasil">Comprar a versão completa no itch.io</a><a class="b" href="https://albuquerque-voxgames.itch.io/vox-01">Jogar a demo grátis</a></div></div></article>
-<div class="galeria" id="galeria" hidden></div>
 <article class="carta"><div><h2>DECRETO</h2><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><div class="acoes"><a class="b c" href="https://albuquerque-voxgames.itch.io/decreto">Jogar DECRETO no itch.io</a></div></div><a href="https://albuquerque-voxgames.itch.io/decreto"><img class="capa" src="decreto.png" width="315" height="250" alt="DECRETO: governe o Brasil, um decreto por vez"></a></article>
 </section>
 <section id="desenvolvimento">
@@ -53,10 +56,11 @@ footer{text-align:center;color:var(--m);font-size:14px;margin-top:30px}footer a{
 <!-- CONTEÚDO COM DATA: coloque data-inicio="AAAA-MM-DD" (ou "AAAA-MM-DD 18:00") em qualquer elemento.
 Exemplo (copie a linha abaixo para FORA deste comentário e mude o texto):
 <article class="jogo" data-inicio="2027-01-15"><div><h3>Novidade</h3><p>Texto que só aparece a partir de 15/01/2027.</p></div></article>
+Para traduzir textos novos, use no <h3> ou <p>: data-en="English text" data-es="Texto en español"
 FIM DO EXEMPLO -->
-<article class="jogo"><img class="arte capa-brasil" src="mapa.jpg" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/vox-brasil">Vox Nation: Brasil</a></h3><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p><span class="ir" aria-hidden="true">Ver no itch.io</span></div></article>
-<article class="jogo"><img class="arte " src="decreto.png" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/decreto">DECRETO</a></h3><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><span class="ir" aria-hidden="true">Ver no itch.io</span></div></article>
-<article class="jogo"><div class="arte obra"><span>EM DESENVOLVIMENTO</span></div><div><h3>Vox Nation: USA</h3><p>A próxima versão de Vox Nation, agora no comando dos Estados Unidos.</p></div></article>
+<article class="jogo"><img class="arte capa-brasil" src="mapa.jpg" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/vox-brasil">Vox Nation: Brasil</a></h3><p>Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.</p><div class="pe"><span class="ir" aria-hidden="true">Ver no itch.io</span><a class="b fb" href="mailto:gustavoalbuquerquevoxgames@gmail.com?subject=Feedback%20-%20Vox%20Nation%3A%20Brasil">Feedback / Sugestões</a></div></div></article>
+<article class="jogo"><img class="arte " src="decreto.png" alt=""><div><h3><a href="https://albuquerque-voxgames.itch.io/decreto">DECRETO</a></h3><p>Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.</p><div class="pe"><span class="ir" aria-hidden="true">Ver no itch.io</span><a class="b fb" href="mailto:gustavoalbuquerquevoxgames@gmail.com?subject=Feedback%20-%20DECRETO">Feedback / Sugestões</a></div></div></article>
+<article class="jogo"><div class="arte obra"><span>EM DESENVOLVIMENTO</span></div><div><h3>Vox Nation: USA</h3><p>A próxima versão de Vox Nation, agora no comando dos Estados Unidos.</p><div class="pe"><a class="b fb" href="mailto:gustavoalbuquerquevoxgames@gmail.com?subject=Feedback%20-%20Vox%20Nation%3A%20USA">Feedback / Sugestões</a></div></div></article>
 </div>
 </section>
 <section id="devlogs">
@@ -68,12 +72,36 @@ FIM DO EXEMPLO -->
 <div class="grade" id="v-canal"></div>
 <h2 class="titulo">Criadores que jogaram</h2>
 <div class="grade" id="v-criadores"></div>
-</section></main>
+</section>
+<section id="wiki">
+<h2 class="titulo">Wiki: Vox Nation: Brasil</h2>
+<label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" placeholder="Pesquisar na Wiki" aria-label="Pesquisar na Wiki"></label>
+<div class="mini" role="tablist"><button role="tab" data-w="mundo">Mundo</button><button role="tab" data-w="mercado">Mercado</button><button role="tab" data-w="governo">Governo</button><button role="tab" data-w="calculos">Cálculos</button></div>
+<article class="item" data-wiki="mundo"><h3 data-en="States, regions and groups" data-es="Estados, regiones y grupos">Estados, regiões e grupos</h3><p data-en="27 states in 5 regions and 6 social groups. Starting support, before your profile: Outskirts 55, Workers 52, Business 50, Middle class 48, Agribusiness 45, Evangelicals 42. Northeast 58, Southeast 49, North 48, South 43, Center-West 42." data-es="27 estados en 5 regiones y 6 grupos sociales. Apoyo inicial, antes de tu perfil: Periferias 55, Trabajadores 52, Empresariado 50, Clase media 48, Agronegocio 45, Evangélicos 42. Nordeste 58, Sudeste 49, Norte 48, Sur 43, Centro-Oeste 42.">27 estados em 5 regiões e 6 grupos sociais. Apoio inicial, antes do seu perfil: Periferias 55, Trabalhadores 52, Empresariado 50, Classe média 48, Agronegócio 45, Evangélicos 42. Nordeste 58, Sudeste 49, Norte 48, Sul 43, Centro-Oeste 42.</p></article>
+<article class="item" data-wiki="mundo"><h3 data-en="Society" data-es="Sociedad">Sociedade</h3><p data-en="6 service areas scored 0 to 100. Spending improves them; cuts or neglect make them worse. Poverty, homicides and inequality respond to the economy and social policy." data-es="6 áreas de servicio con índice de 0 a 100. Invertir lo mejora; recortar o abandonar lo empeora. La pobreza, los homicidios y la desigualdad reaccionan a la economía y las políticas sociales.">6 áreas de serviço com índice de 0 a 100. Investir melhora o índice; cortar ou deixar parado piora. Pobreza, homicídios e desigualdade reagem à economia e às políticas sociais.</p></article>
+<article class="item" data-wiki="mundo"><h3 data-en="Diplomacy" data-es="Diplomacia">Diplomacia</h3><p data-en="35 countries on the map. Relations range from 0 to 100. Poor ties with major partners can bring sanctions; great ties, spontaneous deals. Joining the OECD takes 24 months." data-es="35 países en el mapa. La relación va de 0 a 100. Malas relaciones con grandes socios pueden traer sanciones; excelentes, acuerdos espontáneos. Entrar en la OCDE lleva 24 meses.">35 países no mapa. A relação vai de 0 a 100. Relações ruins com grandes parceiros podem gerar sanções; ótimas, acordos espontâneos. Entrar na OCDE leva 24 meses.</p></article>
+<article class="item" data-wiki="mundo"><h3 data-en="Dilemmas and events" data-es="Dilemas y eventos">Dilemas e eventos</h3><p data-en="There are 37 dilemmas and 26 external events. Dilemmas expire in 3 months, and not deciding costs approval and confidence. Answering an event in writing can reduce the damage." data-es="Hay 37 dilemas y 26 eventos externos. Los dilemas vencen en 3 meses, y no decidir cuesta aprobación y confianza. Responder a un evento por texto puede reducir el daño.">São 37 dilemas e 26 eventos externos. Dilemas expiram em 3 meses, e não decidir custa aprovação e confiança. Responder a um evento por texto pode reduzir o estrago.</p></article>
+<article class="item" data-wiki="mundo"><h3 data-en="World ranking" data-es="Ranking mundial">Ranking mundial</h3><p data-en="The IDC index compares Brazil with other countries out of 100 points. Tiers: Developing (below 40), Emerging (40), Advanced emerging (56) and First world (66, with minimum targets)." data-es="El IDC compara Brasil con otros países sobre 100 puntos. Categorías: En desarrollo (menos de 40), Emergente (40), Emergente avanzado (56) y Primer mundo (66, con metas mínimas).">O IDC compara o Brasil com outros países em 100 pontos. Categorias: Em desenvolvimento (abaixo de 40), Emergente (40), Emergente avançado (56) e 1º mundo (66, com metas mínimas).</p></article>
+<article class="item" data-wiki="mercado"><h3 data-en="Indicators" data-es="Indicadores">Indicadores</h3><p data-en="Country risk: confidence, debt, crises and the outside world.&#10;Dollar: risk, Selic rate, inflation, external accounts and China.&#10;Ibovespa: interest, inflation, GDP and risk.&#10;Confidence: rises with the primary result and GDP; falls with high debt, inflation and crisis." data-es="Riesgo país: confianza, deuda, crisis y exterior.&#10;Dólar: riesgo, tasa Selic, inflación, cuentas externas y China.&#10;Ibovespa: intereses, inflación, PIB y riesgo.&#10;Confianza: sube con el resultado primario y el PIB; cae con deuda alta, inflación y crisis.">Risco-país: confiança, dívida, crises e exterior.&#10;Dólar: risco, Selic, inflação, contas externas e China.&#10;Ibovespa: juros, inflação, PIB e risco.&#10;Confiança: sobe com primário e PIB; cai com dívida alta, inflação e crise.</p></article>
+<article class="item" data-wiki="mercado"><h3 data-en="State companies and privatization" data-es="Estatales y privatizaciones">Estatais e privatizações</h3><p data-en="33 assets can be privatized or leased as concessions. The price depends on market mood, proceeds reduce the debt and dividends stop. You can sell part or keep a golden share. Limit: 3 approved privatizations a year." data-es="33 activos pueden privatizarse o concesionarse. El precio depende del ánimo del mercado, el ingreso reduce la deuda y dejan de entrar dividendos. Puedes vender una parte o conservar una acción de oro. Límite: 3 privatizaciones aprobadas al año.">33 ativos podem ser privatizados ou concedidos. O preço depende do humor do mercado, a receita abate a dívida e os dividendos deixam de entrar. Você pode vender parte ou manter golden share. Limite: 3 privatizações aprovadas por ano.</p></article>
+<article class="item" data-wiki="mercado"><h3 data-en="Taxes" data-es="Impuestos">Impostos</h3><p data-en="There are 15 taxes. Starting values: top income tax 27.5%, exemption up to R$ 5,000, corporate tax 34%, consumption 15.5% of GDP, payroll 20%, high incomes 10%, imports 12%. Raising consumption taxes causes outrage and protests." data-es="Hay 15 impuestos. Valores iniciales: renta máxima 27,5%, exención de R$ 5.000, sociedades 34%, consumo 15,5% del PIB, nómina 20%, altas rentas 10%, importación 12%. Subir el consumo genera indignación y protestas.">São 15 impostos. Valores iniciais: IR máximo 27,5%, isenção de R$ 5 mil, IRPJ/CSLL 34%, consumo 15,5% do PIB, folha 20%, altas rendas 10%, importação 12%. Subir o consumo gera indignação e protestos.</p></article>
+<article class="item" data-wiki="mercado"><h3 data-en="Central Bank" data-es="Banco Central">Banco Central</h3><p data-en="You do not control interest rates while the Central Bank is independent. Its rate committee meets 8 times a year. In month 24 you appoint its president from 3 candidates." data-es="No controlas los intereses mientras el Banco Central sea autónomo. Su comité se reúne 8 veces al año. En el mes 24 nombras a su presidente entre 3 candidatos.">Você não controla os juros enquanto o BC for autônomo. O Copom se reúne 8 vezes por ano. No mês 24 você nomeia o presidente do BC entre 3 candidatos.</p></article>
+<article class="item" data-wiki="governo"><h3 data-en="Your president" data-es="Tu presidente">Seu presidente</h3><p data-en="8 personality traits, 5 ready-made profiles and 6 ideological axes. Support from the 14 party blocs depends on their ideological distance from you. A term lasts 48 months." data-es="8 rasgos de personalidad, 5 perfiles listos y 6 ejes ideológicos. El apoyo de los 14 bloques partidarios depende de su distancia ideológica contigo. El mandato dura 48 meses.">8 traços de personalidade, 5 perfis prontos e 6 eixos ideológicos. O apoio dos 14 blocos partidários depende da distância ideológica até você. O mandato tem 48 meses.</p></article>
+<article class="item" data-wiki="governo"><h3 data-en="Congress" data-es="Congreso">Congresso</h3><p data-en="Law: 257 in the Chamber and 41 in the Senate, 2 months.&#10;Constitutional amendment: 308 and 49, 4 months.&#10;Provisional measure: simple majority, takes effect at once." data-es="Ley: 257 en la Cámara y 41 en el Senado, en 2 meses.&#10;Enmienda constitucional: 308 y 49, en 4 meses.&#10;Medida provisional: mayoría simple, rige de inmediato.">Lei: 257 na Câmara e 41 no Senado, em 2 meses.&#10;PEC: 308 e 49, em 4 meses.&#10;Medida Provisória: maioria simples, vale desde já.</p></article>
+<article class="item" data-wiki="governo"><h3 data-en="Corruption and impeachment" data-es="Corrupción e impeachment">Corrupção e impeachment</h3><p data-en="Handing ministries to parties and budget amendments raise corruption risk. Low approval raises institutional risk. In Realistic mode, impeachment goes through filing, acceptance, committee, Chamber and Senate." data-es="Entregar ministerios a partidos y las enmiendas elevan el riesgo de corrupción. La baja aprobación eleva el riesgo institucional. En modo Realista, el juicio político pasa por pedido, admisión, comisión, Cámara y Senado.">Pastas entregues a partidos e emendas elevam o risco de corrupção. Aprovação baixa eleva o risco institucional. No modo Realista, o impeachment passa por pedido, acolhimento, comissão, Câmara e Senado.</p></article>
+<article class="item" data-wiki="governo"><h3 data-en="Re-election and modes" data-es="Reelección y modos">Reeleição e modos</h3><p data-en="You decide whether to run 8 months before the end, with a campaign and two rounds. Modes: Realistic (everything), Classic (some mechanics off) and God (control the rules)." data-es="Decides si te presentas 8 meses antes del final, con campaña y dos vueltas. Modos: Realista (todo), Clásico (sin algunas mecánicas) y Dios (control de las reglas).">A decisão de concorrer vem 8 meses antes do fim, com campanha e dois turnos. Modos: Realista (tudo), Clássico (sem algumas mecânicas) e Deus (controle das regras).</p></article>
+<article class="item" data-wiki="calculos"><h3 data-en="Approval" data-es="Aprobación">Aprovação</h3><p data-en="Ranges from 5 to 64.&#10;score = 50 + 6×(GDP − 1.8) − 5×(inflation − max(4, initial)) − 4×(unemployment − max(6, initial))&#10;T = 0.4×groups + 0.3×services + 0.3×score + government effects&#10;target = 28 + 0.6×(T − 20), from 12 to 64; minus 2 per inflation point above 10 (max 10)&#10;Each month it moves 20% toward the target, with random variation." data-es="Va de 5 a 64.&#10;nota = 50 + 6×(PIB − 1,8) − 5×(inflación − máx(4, inicial)) − 4×(desempleo − máx(6, inicial))&#10;T = 0,4×grupos + 0,3×servicios + 0,3×nota + efectos de gobierno&#10;objetivo = 28 + 0,6×(T − 20), entre 12 y 64; menos 2 por punto de inflación sobre 10 (máx. 10)&#10;Cada mes avanza 20% hacia el objetivo, con variación aleatoria.">Vai de 5 a 64.&#10;nota = 50 + 6×(PIB − 1,8) − 5×(inflação − máx(4, inicial)) − 4×(desemprego − máx(6, inicial))&#10;T = 0,4×grupos + 0,3×serviços + 0,3×nota + efeitos de governo&#10;alvo = 28 + 0,6×(T − 20), entre 12 e 64; menos 2 por ponto de inflação acima de 10 (máx. 10)&#10;A cada mês anda 20% até o alvo, com variação aleatória.</p></article>
+<article class="item" data-wiki="calculos"><h3 data-en="Votes in Congress" data-es="Votos en el Congreso">Votos no Congresso</h3><p data-en="votes = seats × chance&#10;chance = 1 / (1 + e^−((support − 50)/12))&#10;Support 26 = 12%; 50 = 50%; 74 = 88%." data-es="votos = escaños × probabilidad&#10;probabilidad = 1 / (1 + e^−((apoyo − 50)/12))&#10;Apoyo 26 = 12%; 50 = 50%; 74 = 88%.">votos = cadeiras × chance&#10;chance = 1 / (1 + e^−((apoio − 50)/12))&#10;Apoio 26 = 12%; 50 = 50%; 74 = 88%.</p></article>
+<article class="item" data-wiki="calculos"><h3 data-en="GDP and unemployment" data-es="PIB y desempleo">PIB e desemprego</h3><p data-en="GDP = potential + 12-month change in output gap + shocks&#10;potential ≈ 1.8 + investment + education − 0.02×(median age − 40)&#10;Unemployment adjusts gradually and falls with infrastructure, education, welfare and public works." data-es="PIB = potencial + variación de la brecha en 12 meses + choques&#10;potencial ≈ 1,8 + inversión + educación − 0,02×(edad mediana − 40)&#10;El desempleo se ajusta poco a poco y baja con infraestructura, educación, asistencia y obras.">PIB = potencial + variação do hiato em 12 meses + choques&#10;potencial ≈ 1,8 + investimento + educação − 0,02×(idade mediana − 40)&#10;O desemprego se ajusta aos poucos e cai com infraestrutura, educação, assistência e obras.</p></article>
+<article class="item" data-wiki="calculos"><h3 data-en="Interest rate (Selic)" data-es="Intereses (Selic)">Juros (Selic)</h3><p data-en="ideal = neutral + expectation + (1 + 0.25×Central Bank bias)×[0.5×(expectation − 3) + 0.4×(inflation − 3)] + 0.25×(GDP − 1.8) + 0.012×(50 − confidence) + 2.5×exchange gap + 0.004×(risk − initial risk)" data-es="ideal = neutral + expectativa + (1 + 0,25×sesgo del BC)×[0,5×(expectativa − 3) + 0,4×(inflación − 3)] + 0,25×(PIB − 1,8) + 0,012×(50 − confianza) + 2,5×desvío cambiario + 0,004×(riesgo − riesgo inicial)">ideal = neutro + expectativa + (1 + 0,25×viés do BC)×[0,5×(expectativa − 3) + 0,4×(inflação − 3)] + 0,25×(PIB − 1,8) + 0,012×(50 − confiança) + 2,5×desvio do câmbio + 0,004×(risco − risco inicial)</p></article>
+<article class="item" data-wiki="calculos"><h3 data-en="Decisions" data-es="Decisiones">Decisões</h3><p data-en="Severity 1, 2 or 3 multiplies effects by 1, 2.2 or 4. Illegal acts add 20, 40 or 60 to institutional risk." data-es="La severidad 1, 2 o 3 multiplica los efectos por 1; 2,2 o 4. Los actos ilegales suman 20, 40 o 60 al riesgo institucional.">A severidade 1, 2 ou 3 multiplica os efeitos por 1; 2,2 ou 4. Atos ilegais somam 20, 40 ou 60 ao risco institucional.</p></article>
+<p id="nada" hidden>Nada encontrado.</p>
+</section>
+</main>
 <footer>Portal Vox Nation · <a href="https://albuquerque-voxgames.itch.io/vox-brasil">itch.io</a></footer></div>
 <script src="devlogs.js"></script><script src="capas.js"></script><script src="videos.js"></script><script src="canal.js"></script><script>
 const imgs=window.CAPAS||{};
 if(imgs.capa)document.querySelectorAll('#capa,.capa-brasil').forEach(e=>e.src=imgs.capa);
-for(const src of imgs.telas||[]){const g=document.getElementById('galeria'),a=document.createElement('a'),i=document.createElement('img');a.href=i.src=src;i.alt='Tela de Vox Nation: Brasil';i.loading='lazy';a.append(i);g.append(a);g.hidden=false}
 const logs=document.getElementById('logs');
 for(const [jogo,posts] of Object.entries(window.DEVLOGS||{})){
  const a=document.createElement('article'),h=document.createElement('h3'),u=document.createElement('ul');h.textContent=jogo;a.append(h,u);
@@ -97,8 +125,59 @@ mostrar('v-criadores',window.VIDEOS?.criadores||[]);
 function quando(t){const [d,h='00:00']=t.trim().split(/[ T]+/);return new Date(d+'T'+h+':00-03:00')}
 const teste=new URLSearchParams(location.search).get('data'),agora=teste?quando(teste):new Date();
 document.querySelectorAll('[data-inicio]').forEach(e=>{if(agora>=quando(e.dataset.inicio))e.classList.add('liberado')});
-function aba(){const h=location.hash.slice(1),n=['desenvolvimento','devlogs','videos'].includes(h)?h:'inicio';
+function aba(){const h=location.hash.slice(1),n=['desenvolvimento','devlogs','videos','wiki'].includes(h)?h:'inicio';
  document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==n);
  document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-selected',b.dataset.a===n))}
 document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>location.hash=b.dataset.a);onhashchange=aba;aba();
+const T={
+'Jogos de simulação e estratégia política':['Political simulation and strategy games','Juegos de simulación y estrategia política'],
+'Início':['Home','Inicio'],'Desenvolvimento':['Development','Desarrollo'],'Vídeos':['Videos','Videos'],
+'Você decide o destino do país. Escreva suas políticas com liberdade e acompanhe os efeitos na economia, no Congresso e na aprovação.':['You decide the country’s fate. Write your own policies freely and follow their effects on the economy, Congress and your approval.','Tú decides el destino del país. Escribe tus políticas con libertad y sigue sus efectos en la economía, el Congreso y la aprobación.'],
+'Comprar a versão completa no itch.io':['Buy the full version on itch.io','Comprar la versión completa en itch.io'],
+'Jogar a demo grátis':['Play the free demo','Jugar la demo gratis'],
+'Governe um Brasil fictício deslizando cartas. Cada decisão mexe nos quatro pilares do seu governo.':['Govern a fictional Brazil by swiping cards. Every decision affects the four pillars of your government.','Gobierna un Brasil ficticio deslizando cartas. Cada decisión afecta los cuatro pilares de tu gobierno.'],
+'Jogar DECRETO no itch.io':['Play DECRETO on itch.io','Jugar DECRETO en itch.io'],
+'Geral':['Overview','General'],'Ver no itch.io':['View on itch.io','Ver en itch.io'],
+'Feedback / Sugestões':['Feedback / Suggestions','Comentarios / Sugerencias'],
+'EM DESENVOLVIMENTO':['IN DEVELOPMENT','EN DESARROLLO'],
+'A próxima versão de Vox Nation, agora no comando dos Estados Unidos.':['The next version of Vox Nation, now in charge of the United States.','La próxima versión de Vox Nation, ahora al mando de Estados Unidos.'],
+'Devlogs do itch.io':['Devlogs from itch.io','Devlogs de itch.io'],
+'Nenhum devlog publicado aqui ainda.':['No devlogs posted here yet.','Todavía no hay devlogs publicados aquí.'],
+'Canal Vox Nation':['Vox Nation channel','Canal Vox Nation'],
+'Criadores que jogaram':['Creators who played','Creadores que jugaron'],
+'Os vídeos aparecem aqui em breve.':['Videos coming here soon.','Los videos aparecerán aquí pronto.'],
+'Abrir o canal':['Open the channel','Abrir el canal'],'Ver no YouTube':['Watch on YouTube','Ver en YouTube'],
+'Pesquisar na Wiki':['Search the Wiki','Buscar en la Wiki'],
+'Conteúdo em breve.':['Content coming soon.','Contenido próximamente.'],
+'Nada encontrado.':['Nothing found.','No se encontró nada.'],
+'DECRETO: governe o Brasil, um decreto por vez':['DECRETO: govern Brazil, one decree at a time','DECRETO: gobierna Brasil, un decreto a la vez'],
+'Governo':['Government','Gobierno'],
+'Idioma':['Language','Idioma'],
+'Mundo':['World','Mundo'],'Mercado':['Market','Mercado'],'Cálculos':['Calculations','Cálculos'],
+'Informações sobre o mundo do jogo.':['Information about the game world.','Información sobre el mundo del juego.'],
+'Informações sobre as empresas e o mercado.':['Information about companies and the market.','Información sobre las empresas y el mercado.'],
+'Como cada coisa é calculada.':['How each thing is calculated.','Cómo se calcula cada cosa.']};
+const originais=new Map();
+function idioma(l){const i={en:0,es:1}[l];
+ const tr=o=>{const k=o.trim();return i!==undefined&&T[k]?o.replace(k,T[k][i]):o};
+ const w=document.createTreeWalker(document.querySelector('.w'),NodeFilter.SHOW_TEXT);
+ for(let n;n=w.nextNode();){if(n.parentElement.closest('[data-en],[data-es]'))continue;if(!originais.has(n))originais.set(n,n.nodeValue);n.nodeValue=tr(originais.get(n))}
+ document.querySelectorAll('[data-en],[data-es]').forEach(e=>{if(!originais.has(e))originais.set(e,e.textContent);e.textContent=e.getAttribute('data-'+l)||originais.get(e)});
+ for(const a of ['alt','placeholder','aria-label'])document.querySelectorAll('['+a+']').forEach(e=>{e._o??={};e._o[a]??=e.getAttribute(a);e.setAttribute(a,tr(e._o[a]))});
+ document.documentElement.lang=l==='pt'?'pt-BR':l;
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ try{localStorage.setItem('idioma',l)}catch(e){}
+ filtrar()}
+let mini='mundo';
+const simples=t=>t.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+function filtrar(){const q=simples(document.getElementById('q').value.trim());let achou=0;
+ document.querySelectorAll('[data-wiki]').forEach(a=>{const ok=q?simples(a.textContent).includes(q):a.dataset.wiki===mini;a.style.display=ok?'':'none';if(ok)achou++});
+ document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-selected',!q&&b.dataset.w===mini));
+ document.getElementById('nada').hidden=achou>0}
+document.getElementById('q').oninput=filtrar;
+document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{mini=b.dataset.w;document.getElementById('q').value='';filtrar()});
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>idioma(b.dataset.l));
+let salvo;try{salvo=localStorage.getItem('idioma')}catch(e){}
+const nav2=(navigator.language||'pt').slice(0,2);
+idioma(salvo||(['pt','en','es'].includes(nav2)?nav2:'en'));
 </script></body></html>
